@@ -1,0 +1,118 @@
+"""Bayesian Optimisation (Gaussian-process based) over discrete beam positions."""
+
+from dataclasses import dataclass
+
+import numpy as np
+from scipy.optimize import OptimizeResult
+from sklearn.gaussian_process import GaussianProcessRegressor
+from sklearn.gaussian_process.kernels import ConstantKernel, Matern
+from skopt import gp_minimize
+from skopt.space import Integer
+from skopt.utils import use_named_args
+
+
+@dataclass(frozen=True)
+class BOParameters:
+    """Settings passed to ``skopt.gp_minimize``."""
+
+    acquisition_function: str = "EI"
+    n_calls: int = 40
+    n_random_starts: int = 10
+    random_state: int = 0
+
+
+DEFAULT_BO_PARAMETERS = BOParameters()
+
+
+@dataclass
+class BayesOptResult:
+    """Outcome of a Bayesian Optimisation run.
+
+    Attributes:
+        best_index: Index into ``x_values`` of the best sample.
+        best_x: Position x/L of the best sample.
+        best_error: Damage index at ``best_x``.
+        sampled_x: Positions evaluated by the optimiser (in order).
+        sampled_errors: Damage index at the sampled positions.
+        surrogate_mean: Mean of the refitted GP surrogate on the full grid.
+        surrogate_std: Standard deviation of the refitted GP surrogate.
+        raw: The raw ``skopt`` optimisation result.
+    """
+
+    best_index: int
+    best_x: float
+    best_error: float
+    sampled_x: np.ndarray
+    sampled_errors: np.ndarray
+    surrogate_mean: np.ndarray
+    surrogate_std: np.ndarray
+    raw: OptimizeResult
+
+
+def _fit_surrogate(
+    sampled_indices: np.ndarray,
+    sampled_errors: np.ndarray,
+    n_points: int,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Refit a low-noise Matern GP to the samples and predict on all indices."""
+    kernel = ConstantKernel(1.0, (1e-3, 1e3)) * Matern(length_scale=1.0, nu=2.5)
+    gpr = GaussianProcessRegressor(
+        kernel=kernel,
+        alpha=1e-10,
+        normalize_y=True,
+        n_restarts_optimizer=5,
+        random_state=0,
+    )
+    gpr.fit(sampled_indices.reshape(-1, 1), sampled_errors)
+
+    grid = np.arange(n_points).reshape(-1, 1)
+    mean, std = gpr.predict(grid, return_std=True)
+    return mean, std
+
+
+def run_bayesian_optimization(
+    x_values: np.ndarray,
+    errors: np.ndarray,
+    parameters: BOParameters = DEFAULT_BO_PARAMETERS,
+) -> BayesOptResult:
+    """Minimise the damage index with GP-based Bayesian Optimisation.
+
+    The search space is the integer index into ``x_values``. After the
+    optimisation a separate GP surrogate is refitted on the sampled points to
+    visualise the model over the whole beam.
+    """
+    errors = np.asarray(errors)
+    n_points = len(x_values)
+
+    space = [Integer(0, n_points - 1, name="idx")]
+
+    @use_named_args(space)
+    def objective(idx: int) -> float:
+        return float(errors[int(idx)])
+
+    result = gp_minimize(
+        func=objective,
+        dimensions=space,
+        acq_func=parameters.acquisition_function,
+        n_calls=parameters.n_calls,
+        n_random_starts=parameters.n_random_starts,
+        random_state=parameters.random_state,
+    )
+
+    sampled_indices = np.array([int(point[0]) for point in result.x_iters])
+    sampled_errors = errors[sampled_indices]
+    surrogate_mean, surrogate_std = _fit_surrogate(
+        sampled_indices, sampled_errors, n_points
+    )
+
+    best_index = int(result.x[0])
+    return BayesOptResult(
+        best_index=best_index,
+        best_x=x_values[best_index],
+        best_error=result.fun,
+        sampled_x=x_values[sampled_indices],
+        sampled_errors=sampled_errors,
+        surrogate_mean=surrogate_mean,
+        surrogate_std=surrogate_std,
+        raw=result,
+    )
