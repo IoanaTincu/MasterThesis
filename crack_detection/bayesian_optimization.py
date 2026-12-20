@@ -1,5 +1,6 @@
 """Bayesian Optimisation (Gaussian-process based) over discrete beam positions."""
 
+import time
 from dataclasses import dataclass
 
 import numpy as np
@@ -36,6 +37,8 @@ class BayesOptResult:
         sampled_errors: Damage index at the sampled positions.
         surrogate_mean: Mean of the refitted GP surrogate on the full grid.
         surrogate_std: Standard deviation of the refitted GP surrogate.
+        surrogate_fit_time: Wall-clock time [s] spent refitting the GP
+            surrogate after the optimisation (not part of the search itself).
         raw: The raw ``skopt`` optimisation result.
     """
 
@@ -46,6 +49,7 @@ class BayesOptResult:
     sampled_errors: np.ndarray
     surrogate_mean: np.ndarray
     surrogate_std: np.ndarray
+    surrogate_fit_time: float
     raw: OptimizeResult
 
 
@@ -101,9 +105,12 @@ def run_bayesian_optimization(
 
     sampled_indices = np.array([int(point[0]) for point in result.x_iters])
     sampled_errors = errors[sampled_indices]
+
+    surrogate_start = time.perf_counter()
     surrogate_mean, surrogate_std = _fit_surrogate(
         sampled_indices, sampled_errors, n_points
     )
+    surrogate_fit_time = time.perf_counter() - surrogate_start
 
     best_index = int(result.x[0])
     return BayesOptResult(
@@ -114,5 +121,6 @@ def run_bayesian_optimization(
         sampled_errors=sampled_errors,
         surrogate_mean=surrogate_mean,
         surrogate_std=surrogate_std,
+        surrogate_fit_time=surrogate_fit_time,
         raw=result,
     )

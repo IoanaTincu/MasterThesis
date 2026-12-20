@@ -1,0 +1,108 @@
+[I 2026-12-20 13:16:33,117] A new study created in memory with name: no-name-544ba9d4-bebc-4c5e-939c-705b589d83b0
+[I 2026-12-20 13:16:33,784] Trial 0 finished with value: 0.4723490337201506 and parameters: {'T0': 0.5611516415334505, 'alpha': 0.9941207163345817, 'step_std': 1.4907884894416696, 'iterations': 1572, 'num_trials': 8}. Best is trial 0 with value: 0.4723490337201506.
+[I 2026-12-20 13:16:34,292] Trial 1 finished with value: 0.23538995620914002 and parameters: {'T0': 0.8658084666909318, 'alpha': 0.9362696184103841, 'step_std': 1.0862726546979018, 'iterations': 330, 'num_trials': 19}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:35,094] Trial 2 finished with value: 0.23538995620914002 and parameters: {'T0': 0.9528924787594207, 'alpha': 0.9339168529866628, 'step_std': 1.1383059197094287, 'iterations': 357, 'num_trials': 35}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:36,369] Trial 3 finished with value: 0.23538995620914002 and parameters: {'T0': 2.6515758596185144, 'alpha': 0.9548874100188177, 'step_std': 0.5692092274221672, 'iterations': 920, 'num_trials': 20}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:36,398] Trial 4 pruned. 
+[I 2026-12-20 13:16:42,554] Trial 5 finished with value: 0.23538995620914002 and parameters: {'T0': 1.9667141639294357, 'alpha': 0.9285173538473431, 'step_std': 1.2230895862776343, 'iterations': 2814, 'num_trials': 39}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:42,573] Trial 6 pruned. 
+[I 2026-12-20 13:16:42,593] Trial 7 pruned. 
+[I 2026-12-20 13:16:42,629] Trial 8 pruned. 
+[I 2026-12-20 13:16:42,688] Trial 9 pruned. 
+[I 2026-12-20 13:16:42,979] Trial 10 finished with value: 0.23684806003792258 and parameters: {'T0': 1.014913284913227, 'alpha': 0.9640424299050787, 'step_std': 1.084430407640024, 'iterations': 147, 'num_trials': 30}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:45,443] Trial 11 finished with value: 0.23538995620914002 and parameters: {'T0': 0.5372341665230167, 'alpha': 0.9409389725409103, 'step_std': 1.604604413289482, 'iterations': 1346, 'num_trials': 37}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:46,996] Trial 12 finished with value: 0.23538995620914002 and parameters: {'T0': 2.357291455508502, 'alpha': 0.95706633499857, 'step_std': 0.6973397535371179, 'iterations': 1087, 'num_trials': 22}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:47,231] Trial 13 pruned. 
+[I 2026-12-20 13:16:48,979] Trial 14 finished with value: 0.4149074643249865 and parameters: {'T0': 0.6166744836514609, 'alpha': 0.9496737732245414, 'step_std': 0.9752366940165972, 'iterations': 1856, 'num_trials': 15}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:49,241] Trial 15 finished with value: 0.23538995620914002 and parameters: {'T0': 1.128145524191855, 'alpha': 0.9358135466238947, 'step_std': 1.3828074090296503, 'iterations': 285, 'num_trials': 16}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:49,252] Trial 16 pruned. 
+[I 2026-12-20 13:16:49,260] Trial 17 pruned. 
+[I 2026-12-20 13:16:49,702] Trial 18 finished with value: 0.23538995620914002 and parameters: {'T0': 0.8164448785713865, 'alpha': 0.9418895609647052, 'step_std': 1.4224180513799136, 'iterations': 291, 'num_trials': 23}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:49,793] Trial 19 pruned. 
+[I 2026-12-20 13:16:50,677] Trial 20 finished with value: 0.23538995620914002 and parameters: {'T0': 1.8472357760954257, 'alpha': 0.917197977740791, 'step_std': 1.103287209557156, 'iterations': 763, 'num_trials': 21}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:52,132] Trial 21 finished with value: 0.23538995620914002 and parameters: {'T0': 1.0313244655578508, 'alpha': 0.9458973964121253, 'step_std': 0.8021333550563448, 'iterations': 687, 'num_trials': 34}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:53,259] Trial 22 finished with value: 0.23538995620914002 and parameters: {'T0': 1.140075209529977, 'alpha': 0.9204955362175182, 'step_std': 1.3952857955533258, 'iterations': 734, 'num_trials': 31}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:53,271] Trial 23 pruned. 
+[I 2026-12-20 13:16:54,784] Trial 24 finished with value: 0.23538995620914002 and parameters: {'T0': 1.0397270222588788, 'alpha': 0.9594286964526199, 'step_std': 1.1415981432946176, 'iterations': 1242, 'num_trials': 27}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:54,790] Trial 25 pruned. 
+[I 2026-12-20 13:16:55,567] Trial 26 finished with value: 0.23538995620914002 and parameters: {'T0': 1.1294573730695807, 'alpha': 0.918477704295021, 'step_std': 0.4629253680826909, 'iterations': 627, 'num_trials': 22}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:56,611] Trial 27 finished with value: 0.23538995620914002 and parameters: {'T0': 0.37251548232347786, 'alpha': 0.9242064802349704, 'step_std': 1.2953868665254407, 'iterations': 589, 'num_trials': 34}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:56,620] Trial 28 pruned. 
+[I 2026-12-20 13:16:56,647] Trial 29 pruned. 
+[I 2026-12-20 13:16:56,652] Trial 30 pruned. 
+[I 2026-12-20 13:16:56,665] Trial 31 pruned. 
+[I 2026-12-20 13:16:56,674] Trial 32 pruned. 
+[I 2026-12-20 13:16:57,252] Trial 33 finished with value: 0.23538995620914002 and parameters: {'T0': 1.1189458101979008, 'alpha': 0.9299954523543777, 'step_std': 1.3314081068151589, 'iterations': 501, 'num_trials': 27}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:57,268] Trial 34 pruned. 
+[I 2026-12-20 13:16:57,796] Trial 35 finished with value: 0.23538995620914002 and parameters: {'T0': 0.9167107295073953, 'alpha': 0.933821685443439, 'step_std': 1.3213998583802016, 'iterations': 828, 'num_trials': 14}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:57,817] Trial 36 pruned. 
+[I 2026-12-20 13:16:58,069] Trial 37 finished with value: 0.23538995620914002 and parameters: {'T0': 0.8189069108061267, 'alpha': 0.9391680514517787, 'step_std': 1.0443616647079839, 'iterations': 277, 'num_trials': 18}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:16:59,711] Trial 38 finished with value: 0.23538995620914002 and parameters: {'T0': 1.2326828604488305, 'alpha': 0.9508000564418398, 'step_std': 1.2162365187248874, 'iterations': 1021, 'num_trials': 37}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:00,157] Trial 39 finished with value: 0.23538995620914002 and parameters: {'T0': 1.4603080178086356, 'alpha': 0.921662541567025, 'step_std': 1.3509459130648998, 'iterations': 458, 'num_trials': 22}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:00,179] Trial 40 pruned. 
+[I 2026-12-20 13:17:00,199] Trial 41 pruned. 
+[I 2026-12-20 13:17:00,207] Trial 42 pruned. 
+[I 2026-12-20 13:17:00,230] Trial 43 pruned. 
+[I 2026-12-20 13:17:00,243] Trial 44 pruned. 
+[I 2026-12-20 13:17:00,263] Trial 45 pruned. 
+[I 2026-12-20 13:17:00,287] Trial 46 pruned. 
+[I 2026-12-20 13:17:00,597] Trial 47 finished with value: 0.23538995620914002 and parameters: {'T0': 0.42125853916933514, 'alpha': 0.9486125576983687, 'step_std': 1.3780859543570274, 'iterations': 355, 'num_trials': 19}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:00,601] Trial 48 pruned. 
+[I 2026-12-20 13:17:00,729] Trial 49 finished with value: 0.32514871026706327 and parameters: {'T0': 1.4000833018375245, 'alpha': 0.9093925891862538, 'step_std': 1.8317103724920445, 'iterations': 189, 'num_trials': 15}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:01,802] Trial 50 finished with value: 0.23538995620914002 and parameters: {'T0': 0.6487083324442444, 'alpha': 0.940456023864438, 'step_std': 1.607731931681119, 'iterations': 1114, 'num_trials': 23}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:01,807] Trial 51 pruned. 
+[I 2026-12-20 13:17:01,951] Trial 52 finished with value: 0.4149074643249865 and parameters: {'T0': 0.4411518349801426, 'alpha': 0.9370353725843839, 'step_std': 1.490262491054731, 'iterations': 297, 'num_trials': 10}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:01,994] Trial 53 pruned. 
+[I 2026-12-20 13:17:02,028] Trial 54 pruned. 
+[I 2026-12-20 13:17:03,078] Trial 55 finished with value: 0.23538995620914002 and parameters: {'T0': 1.8066920473440922, 'alpha': 0.9177759265667436, 'step_std': 1.6525260730360567, 'iterations': 1007, 'num_trials': 27}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:03,092] Trial 56 pruned. 
+[I 2026-12-20 13:17:03,924] Trial 57 finished with value: 0.32514871026706327 and parameters: {'T0': 1.4682230415119608, 'alpha': 0.930327674077741, 'step_std': 1.4146544617668722, 'iterations': 1073, 'num_trials': 18}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:04,812] Trial 58 finished with value: 0.23538995620914002 and parameters: {'T0': 1.6599352297767305, 'alpha': 0.9502690439193751, 'step_std': 1.5055720717764274, 'iterations': 982, 'num_trials': 20}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:06,135] Trial 59 finished with value: 0.23538995620914002 and parameters: {'T0': 0.6634852194007934, 'alpha': 0.95409401283075, 'step_std': 1.068164173538781, 'iterations': 1066, 'num_trials': 28}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:06,227] Trial 60 pruned. 
+[I 2026-12-20 13:17:06,271] Trial 61 pruned. 
+[I 2026-12-20 13:17:07,697] Trial 62 finished with value: 0.23538995620914002 and parameters: {'T0': 0.5669745625538677, 'alpha': 0.9357152931684555, 'step_std': 1.1697078056953483, 'iterations': 870, 'num_trials': 30}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:07,706] Trial 63 pruned. 
+[I 2026-12-20 13:17:07,710] Trial 64 pruned. 
+[I 2026-12-20 13:17:07,741] Trial 65 pruned. 
+[I 2026-12-20 13:17:07,765] Trial 66 pruned. 
+[I 2026-12-20 13:17:08,439] Trial 67 finished with value: 0.23538995620914002 and parameters: {'T0': 1.072560037571193, 'alpha': 0.9504998678033452, 'step_std': 1.0454007186337606, 'iterations': 597, 'num_trials': 26}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:08,505] Trial 68 pruned. 
+[I 2026-12-20 13:17:08,530] Trial 69 pruned. 
+[I 2026-12-20 13:17:08,551] Trial 70 pruned. 
+[I 2026-12-20 13:17:09,389] Trial 71 finished with value: 0.23538995620914002 and parameters: {'T0': 2.8920496807314957, 'alpha': 0.928497447319025, 'step_std': 1.448004260125116, 'iterations': 848, 'num_trials': 21}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:11,079] Trial 72 finished with value: 0.23538995620914002 and parameters: {'T0': 1.7791779461647295, 'alpha': 0.9509836605000515, 'step_std': 1.3747215446460985, 'iterations': 1620, 'num_trials': 23}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:11,115] Trial 73 pruned. 
+[I 2026-12-20 13:17:11,180] Trial 74 pruned. 
+[I 2026-12-20 13:17:11,189] Trial 75 pruned. 
+[I 2026-12-20 13:17:11,272] Trial 76 pruned. 
+[I 2026-12-20 13:17:11,326] Trial 77 pruned. 
+[I 2026-12-20 13:17:12,543] Trial 78 finished with value: 0.23538995620914002 and parameters: {'T0': 0.6960428473493462, 'alpha': 0.9287171519866143, 'step_std': 1.6852224168709684, 'iterations': 971, 'num_trials': 26}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:14,061] Trial 79 finished with value: 0.23538995620914002 and parameters: {'T0': 1.6985495347290398, 'alpha': 0.9261014675448349, 'step_std': 1.525361665114171, 'iterations': 1233, 'num_trials': 26}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:14,100] Trial 80 pruned. 
+[I 2026-12-20 13:17:14,123] Trial 81 pruned. 
+[I 2026-12-20 13:17:17,420] Trial 82 finished with value: 0.23538995620914002 and parameters: {'T0': 2.7577983165151276, 'alpha': 0.9513286549822866, 'step_std': 1.6754428030215849, 'iterations': 2529, 'num_trials': 30}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:18,168] Trial 83 finished with value: 0.23538995620914002 and parameters: {'T0': 0.6011632445016549, 'alpha': 0.9279251705137739, 'step_std': 1.2238246076361814, 'iterations': 484, 'num_trials': 29}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:20,356] Trial 84 finished with value: 0.23538995620914002 and parameters: {'T0': 2.0164424656833444, 'alpha': 0.9380787174669989, 'step_std': 1.5454127021518471, 'iterations': 2187, 'num_trials': 23}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:22,372] Trial 85 finished with value: 0.23538995620914002 and parameters: {'T0': 0.7030900924863196, 'alpha': 0.9309529524472622, 'step_std': 1.1029579624840598, 'iterations': 1186, 'num_trials': 37}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:22,389] Trial 86 pruned. 
+[I 2026-12-20 13:17:22,429] Trial 87 pruned. 
+[I 2026-12-20 13:17:28,061] Trial 88 finished with value: 0.23538995620914002 and parameters: {'T0': 1.6638547573701237, 'alpha': 0.9224994376452008, 'step_std': 1.2977441539984602, 'iterations': 3754, 'num_trials': 28}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:28,124] Trial 89 pruned. 
+[I 2026-12-20 13:17:31,414] Trial 90 finished with value: 0.23538995620914002 and parameters: {'T0': 1.1493048728873925, 'alpha': 0.9591912029177464, 'step_std': 1.2517773586874006, 'iterations': 2087, 'num_trials': 26}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:32,323] Trial 91 finished with value: 0.23538995620914002 and parameters: {'T0': 0.8681226408944649, 'alpha': 0.9531808727453799, 'step_std': 1.346481449217265, 'iterations': 565, 'num_trials': 20}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:39,034] Trial 92 finished with value: 0.23538995620914002 and parameters: {'T0': 0.5311301437524635, 'alpha': 0.9291325341046686, 'step_std': 1.7175985829875977, 'iterations': 3175, 'num_trials': 35}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:40,873] Trial 93 finished with value: 0.23538995620914002 and parameters: {'T0': 1.076537020003887, 'alpha': 0.9291231365779882, 'step_std': 1.3066714438181464, 'iterations': 1243, 'num_trials': 22}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:41,045] Trial 94 pruned. 
+[I 2026-12-20 13:17:41,150] Trial 95 pruned. 
+[I 2026-12-20 13:17:41,213] Trial 96 pruned. 
+[I 2026-12-20 13:17:47,076] Trial 97 finished with value: 0.23538995620914002 and parameters: {'T0': 2.116294295926377, 'alpha': 0.9446537299011193, 'step_std': 1.526473408058638, 'iterations': 4404, 'num_trials': 22}. Best is trial 1 with value: 0.23538995620914002.
+[I 2026-12-20 13:17:47,177] Trial 98 pruned. 
+[I 2026-12-20 13:17:47,208] Trial 99 pruned. 
+Best SA + restart-count parameters found by Optuna:
+  T0         = 0.8658
+  alpha      = 0.93627
+  step_std   = 1.0863
+  iterations = 330
+  num_trials = 19
+  mean error = 0.235390

@@ -5,7 +5,9 @@ For every scenario the damage index is computed once; then each algorithm is
 run ``--trials`` times (interleaved DE -> SA -> BO per trial). A run counts as
 a success if the returned position matches the true crack position within
 ``SUCCESS_TOLERANCE``. Success counts and average run times are printed and
-written to a CSV file.
+written to a CSV file. For BO two times are reported: the full run time
+including the post-hoc GP surrogate refit, and the time without that refit
+(i.e. the optimisation itself).
 
 Example:
     python run_all_scenarios.py
@@ -38,18 +40,27 @@ from crack_detection.config import (
 from crack_detection.differential_evolution import run_differential_evolution
 from crack_detection.simulated_annealing import run_simulated_annealing
 
+def _run_bo(x_values: np.ndarray, errors: np.ndarray) -> tuple[float, float]:
+    result = run_bayesian_optimization(x_values, errors)
+    return result.best_x, result.surrogate_fit_time
+
+
 #: Algorithms in the order in which they are run inside each trial.
-#: Each callable maps (x_values, errors) to the best position found.
-ALGORITHMS: dict[str, Callable[[np.ndarray, np.ndarray], float]] = {
-    "DE": lambda x, e: run_differential_evolution(x, e).best_x,
-    "SA": lambda x, e: run_simulated_annealing(x, e).best_x,
-    "BO": lambda x, e: run_bayesian_optimization(x, e).best_x,
+#: Each callable maps (x_values, errors) to (best position found, time [s]
+#: spent on post-processing that is not part of the search itself).
+ALGORITHMS: dict[str, Callable[[np.ndarray, np.ndarray], tuple[float, float]]] = {
+    "DE": lambda x, e: (run_differential_evolution(x, e).best_x, 0.0),
+    "SA": lambda x, e: (run_simulated_annealing(x, e).best_x, 0.0),
+    "BO": _run_bo,
 }
 
 CSV_HEADER = [
     "true_x",
     *(f"{name}_successes" for name in ALGORITHMS),
-    *(f"{name}_time_avg" for name in ALGORITHMS),
+    "DE_time_avg",
+    "SA_time_avg",
+    "BO_time_avg_with_refit",
+    "BO_time_avg_without_refit",
 ]
 
 
@@ -57,6 +68,8 @@ CSV_HEADER = [
 class AlgorithmStats:
     successes: int = 0
     total_time: float = 0.0
+    #: Run time excluding post-processing (for BO: without the GP refit).
+    search_time: float = 0.0
 
 
 @dataclass
@@ -67,6 +80,9 @@ class ScenarioResult:
 
     def average_time(self, name: str) -> float:
         return self.stats[name].total_time / self.trials
+
+    def average_search_time(self, name: str) -> float:
+        return self.stats[name].search_time / self.trials
 
 
 def run_scenario(scenario: Scenario, trials: int) -> ScenarioResult:
@@ -82,8 +98,10 @@ def run_scenario(scenario: Scenario, trials: int) -> ScenarioResult:
     for _ in range(trials):
         for name, algorithm in ALGORITHMS.items():
             start = time.perf_counter()
-            best_x = algorithm(x_values, errors)
-            result.stats[name].total_time += time.perf_counter() - start
+            best_x, postprocessing_time = algorithm(x_values, errors)
+            elapsed = time.perf_counter() - start
+            result.stats[name].total_time += elapsed
+            result.stats[name].search_time += elapsed - postprocessing_time
 
             if abs(best_x - scenario.true_x) <= SUCCESS_TOLERANCE:
                 result.stats[name].successes += 1
@@ -97,6 +115,7 @@ def format_summary(result: ScenarioResult) -> str:
         f"{result.average_time(name):.4f}s on average per trial"
         for name in ALGORITHMS
     ]
+    parts[-1] += f" ({result.average_search_time('BO'):.4f}s without GP refit)"
     return f"x={result.scenario.true_x:.3f}: " + ", ".join(parts)
 
 
@@ -104,7 +123,10 @@ def to_csv_row(result: ScenarioResult) -> list:
     return [
         result.scenario.true_x,
         *(result.stats[name].successes for name in ALGORITHMS),
-        *(f"{result.average_time(name):.6f}" for name in ALGORITHMS),
+        f"{result.average_time('DE'):.6f}",
+        f"{result.average_time('SA'):.6f}",
+        f"{result.average_time('BO'):.6f}",
+        f"{result.average_search_time('BO'):.6f}",
     ]
 
 

@@ -74,7 +74,11 @@ python tune_hyperparameters.py
 * A run succeeds if `|x_found - x_true| <= 1e-6`, i.e. it finds the
   exact grid point.
 * The output CSV holds the success count and average run time per algorithm
-  for each scenario.
+  for each scenario. BO has two time columns: `BO_time_avg_with_refit`
+  (full run, including the post-hoc GP surrogate refit used for plotting) and
+  `BO_time_avg_without_refit` (the `gp_minimize` search only). The refit is
+  timed inside `run_bayesian_optimization` (`BayesOptResult.surrogate_fit_time`)
+  and subtracted from the measured wall-clock time of the same run.
 
 BO uses a fixed `random_state=0`, so all of its trials for a given scenario
 are identical. Only its run time varies.
