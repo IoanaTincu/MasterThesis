@@ -2,6 +2,7 @@
 
 import time
 from dataclasses import dataclass
+from typing import Optional
 
 import numpy as np
 from scipy.optimize import OptimizeResult
@@ -14,12 +15,19 @@ from skopt.utils import use_named_args
 
 @dataclass(frozen=True)
 class BOParameters:
-    """Settings passed to ``skopt.gp_minimize``."""
+    """Settings passed to ``skopt.gp_minimize``.
+
+    Attributes:
+        random_state: Seed for ``gp_minimize``. If ``None`` (default), a fresh
+            seed is drawn from NumPy's global RNG on every run, so repeated
+            runs differ (like SA and DE) while ``np.random.seed`` still makes
+            a whole experiment reproducible.
+    """
 
     acquisition_function: str = "EI"
     n_calls: int = 40
     n_random_starts: int = 10
-    random_state: int = 0
+    random_state: Optional[int] = None
 
 
 DEFAULT_BO_PARAMETERS = BOParameters()
@@ -94,13 +102,17 @@ def run_bayesian_optimization(
     def objective(idx: int) -> float:
         return float(errors[int(idx)])
 
+    random_state = parameters.random_state
+    if random_state is None:
+        random_state = int(np.random.randint(2**31 - 1))
+
     result = gp_minimize(
         func=objective,
         dimensions=space,
         acq_func=parameters.acquisition_function,
         n_calls=parameters.n_calls,
         n_random_starts=parameters.n_random_starts,
-        random_state=parameters.random_state,
+        random_state=random_state,
     )
 
     sampled_indices = np.array([int(point[0]) for point in result.x_iters])

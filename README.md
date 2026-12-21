@@ -80,5 +80,6 @@ python tune_hyperparameters.py
   timed inside `run_bayesian_optimization` (`BayesOptResult.surrogate_fit_time`)
   and subtracted from the measured wall-clock time of the same run.
 
-BO uses a fixed `random_state=0`, so all of its trials for a given scenario
-are identical. Only its run time varies.
+BO draws a new `gp_minimize` seed from NumPy's global RNG on every run, so
+its trials differ just like those of SA and DE. Pass `--seed` to make the
+whole benchmark reproducible.

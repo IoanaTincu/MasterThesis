@@ -1,0 +1,6 @@
+Running 11 scenarios x 1000 trials for DE, SA, BO
+
+x=0.034: DE 968/1000 in 0.0235s on average per trial, SA 878/1000 in 0.0243s on average per trial, BO 1000/1000 in 2.2359s on average per trial (2.1650s without GP refit)
+x=0.288: DE 1000/1000 in 0.0205s on average per trial, SA 985/1000 in 0.0213s on average per trial, BO 1000/1000 in 2.1565s on average per trial (2.1031s without GP refit)
+x=0.338: DE 993/1000 in 0.0218s on average per trial, SA 942/1000 in 0.0226s on average per trial, BO 1000/1000 in 2.3782s on average per trial (2.3223s without GP refit)
+x=0.486: DE 970/1000 in 0.0239s on average per trial, SA 948/1000 in 0.0247s on average per trial, BO 0/1000 in 2.4844s on average per trial (2.4321s without GP refit)

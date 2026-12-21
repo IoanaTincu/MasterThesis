@@ -1,0 +1,15 @@
+Running 11 scenarios x 1000 trials for DE, SA, BO
+
+x=0.034: DE 961/1000 in 0.0205s on average per trial, SA 875/1000 in 0.0215s on average per trial, BO 974/1000 in 1.9546s on average per trial (1.8918s without GP refit)
+x=0.288: DE 999/1000 in 0.0205s on average per trial, SA 986/1000 in 0.0215s on average per trial, BO 974/1000 in 1.9660s on average per trial (1.9017s without GP refit)
+x=0.338: DE 992/1000 in 0.0204s on average per trial, SA 936/1000 in 0.0216s on average per trial, BO 887/1000 in 1.9605s on average per trial (1.9033s without GP refit)
+x=0.486: DE 979/1000 in 0.0205s on average per trial, SA 964/1000 in 0.0216s on average per trial, BO 733/1000 in 1.8502s on average per trial (1.7904s without GP refit)
+x=0.512: DE 983/1000 in 0.0205s on average per trial, SA 972/1000 in 0.0215s on average per trial, BO 780/1000 in 1.8236s on average per trial (1.7649s without GP refit)
+x=0.526: DE 992/1000 in 0.0204s on average per trial, SA 972/1000 in 0.0216s on average per trial, BO 927/1000 in 1.8562s on average per trial (1.7951s without GP refit)
+x=0.542: DE 989/1000 in 0.0204s on average per trial, SA 980/1000 in 0.0215s on average per trial, BO 931/1000 in 1.7621s on average per trial (1.6996s without GP refit)
+x=0.724: DE 1000/1000 in 0.0204s on average per trial, SA 999/1000 in 0.0215s on average per trial, BO 847/1000 in 1.7498s on average per trial (1.6847s without GP refit)
+x=0.788: DE 1000/1000 in 0.0204s on average per trial, SA 1000/1000 in 0.0215s on average per trial, BO 759/1000 in 1.7415s on average per trial (1.6759s without GP refit)
+x=0.838: DE 1000/1000 in 0.0205s on average per trial, SA 999/1000 in 0.0215s on average per trial, BO 733/1000 in 1.7385s on average per trial (1.6728s without GP refit)
+x=0.938: DE 1000/1000 in 0.0206s on average per trial, SA 998/1000 in 0.0214s on average per trial, BO 688/1000 in 1.7361s on average per trial (1.6702s without GP refit)
+
+Finished. Results in C:\Users\tincui\Desktop\phd\MasterThesis\results\benchmark_results.csv
