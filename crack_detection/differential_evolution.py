@@ -24,11 +24,26 @@ class DEParameters:
     generations: int = 100
 
 
-#: Settings used in the benchmark over all test scenarios.
-DEFAULT_DE_PARAMETERS = DEParameters()
+#: Tuned hyperparameters used in the benchmark over all test scenarios.
+#: Found with ``python tune_hyperparameters.py de`` (Optuna, CMA-ES sampler
+#: seed 42, 100 trials, measurement A); see ``results/de_tuning_log.txt``.
+#: 83 of the 88 finished trials tied at the minimum error, so these values are
+#: the first configuration that reached it (trial 0), not a unique optimum.
+#: Each run evaluates the error 41 * (154 + 1) = 6355 times.
+DEFAULT_DE_PARAMETERS = DEParameters(
+    population_size=41,
+    mutation_factor=0.6244,
+    crossover_rate=0.9556,
+    generations=154,
+)
 
-#: Larger population and more generations, used in the single-run demo and
-#: the bulk experiment.
+#: The hand-set settings used before the tuning (population 20, F = 0.8,
+#: CR = 0.9, 100 generations); kept for comparison with earlier results.
+UNTUNED_DE_PARAMETERS = DEParameters()
+
+#: Hand-set demo settings (population 30, 200 generations, F = 0.8, CR = 0.9),
+#: used in the single-run demo and the bulk experiment. These are NOT the
+#: tuned benchmark settings in ``DEFAULT_DE_PARAMETERS``.
 EXTENDED_DE_PARAMETERS = DEParameters(population_size=30, generations=200)
 
 

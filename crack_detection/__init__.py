@@ -6,7 +6,7 @@ mode-shape curvatures; three optimisers search for its minimum:
 * Simulated Annealing (``simulated_annealing``), tuned with Optuna
   (``hyperparameter_tuning``)
 * Bayesian Optimisation (``bayesian_optimization``)
-* Differential Evolution (``differential_evolution``)
+* Differential Evolution (``differential_evolution``), also tuned with Optuna
 
 The Optuna module is not imported here so that the package can be used without
 Optuna installed.

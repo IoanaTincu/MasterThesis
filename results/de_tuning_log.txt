@@ -1,0 +1,110 @@
+[I 2026-12-25 00:19:00,391] A new study created in memory with name: no-name-beb87f8b-8595-43de-95e5-d4d558657d40
+[I 2026-12-25 00:19:05,520] Trial 0 finished with value: 0.23538995620914002 and parameters: {'F': 0.6243561663863074, 'CR': 0.9556428757689246, 'population_size': 41, 'generations': 154}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:05,783] Trial 1 finished with value: 0.29037178892835264 and parameters: {'F': 0.6129036946923009, 'CR': 0.5218398227973381, 'population_size': 12, 'generations': 32}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:06,621] Trial 2 finished with value: 0.23538995620914002 and parameters: {'F': 0.5796322644578579, 'CR': 0.5405697545714605, 'population_size': 35, 'generations': 35}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:07,286] Trial 3 finished with value: 0.32514871026706327 and parameters: {'F': 0.8761855962257056, 'CR': 0.7405768254138864, 'population_size': 13, 'generations': 90}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:07,316] Trial 4 pruned. 
+[I 2026-12-25 00:19:16,039] Trial 5 finished with value: 0.23538995620914002 and parameters: {'F': 0.5032757109725285, 'CR': 0.6821835604782609, 'population_size': 45, 'generations': 278}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:16,057] Trial 6 pruned. 
+[I 2026-12-25 00:19:16,074] Trial 7 pruned. 
+[I 2026-12-25 00:19:16,097] Trial 8 pruned. 
+[I 2026-12-25 00:19:16,774] Trial 9 finished with value: 0.23538995620914002 and parameters: {'F': 0.7352638375656747, 'CR': 0.5806144798180426, 'population_size': 17, 'generations': 71}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:16,790] Trial 10 pruned. 
+[I 2026-12-25 00:19:20,245] Trial 11 finished with value: 0.23538995620914002 and parameters: {'F': 0.6789349652249934, 'CR': 0.428573631130698, 'population_size': 41, 'generations': 132}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:21,130] Trial 12 finished with value: 0.35139689431115095 and parameters: {'F': 0.9069986767474538, 'CR': 0.7175859769056414, 'population_size': 15, 'generations': 106}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:29,517] Trial 13 finished with value: 0.23538995620914002 and parameters: {'F': 1.003613267684393, 'CR': 0.5353458243697077, 'population_size': 45, 'generations': 321}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:29,557] Trial 14 pruned. 
+[I 2026-12-25 00:19:31,354] Trial 15 finished with value: 0.23538995620914002 and parameters: {'F': 0.7974660525010224, 'CR': 0.4874122288070347, 'population_size': 20, 'generations': 161}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:31,736] Trial 16 finished with value: 0.5596480511021223 and parameters: {'F': 0.6452977818277292, 'CR': 0.39680080592638145, 'population_size': 11, 'generations': 63}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:33,968] Trial 17 finished with value: 0.23538995620914002 and parameters: {'F': 0.33685663413107997, 'CR': 0.7699331300251401, 'population_size': 20, 'generations': 200}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:36,853] Trial 18 finished with value: 0.23538995620914002 and parameters: {'F': 0.7975710550324387, 'CR': 0.6092476929551613, 'population_size': 27, 'generations': 190}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:38,736] Trial 19 finished with value: 0.23538995620914002 and parameters: {'F': 0.3806315420440608, 'CR': 0.315902645427532, 'population_size': 23, 'generations': 145}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:38,775] Trial 20 pruned. 
+[I 2026-12-25 00:19:40,147] Trial 21 finished with value: 0.23538995620914002 and parameters: {'F': 0.44256242267978374, 'CR': 0.6941780482993163, 'population_size': 53, 'generations': 42}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:42,392] Trial 22 finished with value: 0.23538995620914002 and parameters: {'F': 0.9819470189451373, 'CR': 0.5583660916715392, 'population_size': 61, 'generations': 59}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:42,412] Trial 23 pruned. 
+[I 2026-12-25 00:19:44,041] Trial 24 finished with value: 0.23538995620914002 and parameters: {'F': 0.6332053267932597, 'CR': 0.5485776774765978, 'population_size': 32, 'generations': 89}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:44,128] Trial 25 pruned. 
+[I 2026-12-25 00:19:49,855] Trial 26 finished with value: 0.23538995620914002 and parameters: {'F': 0.45858441764852365, 'CR': 0.45167622574832555, 'population_size': 56, 'generations': 168}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:50,386] Trial 27 finished with value: 0.23538995620914002 and parameters: {'F': 0.3170407580346508, 'CR': 0.5984874481018854, 'population_size': 14, 'generations': 68}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:54,608] Trial 28 finished with value: 0.23538995620914002 and parameters: {'F': 0.5126930569605661, 'CR': 0.7311362276004104, 'population_size': 19, 'generations': 401}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:56,001] Trial 29 finished with value: 0.23538995620914002 and parameters: {'F': 0.5834769136804984, 'CR': 0.6284632574874597, 'population_size': 27, 'generations': 91}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:19:58,500] Trial 30 finished with value: 0.23538995620914002 and parameters: {'F': 0.7464629208281905, 'CR': 0.507380009716904, 'population_size': 26, 'generations': 170}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:00,511] Trial 31 finished with value: 0.23538995620914002 and parameters: {'F': 0.9989172957319187, 'CR': 0.6502364816903702, 'population_size': 18, 'generations': 202}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:02,193] Trial 32 finished with value: 0.23538995620914002 and parameters: {'F': 0.9421296729486801, 'CR': 0.5771988304156148, 'population_size': 19, 'generations': 161}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:04,499] Trial 33 finished with value: 0.23538995620914002 and parameters: {'F': 0.5264527812393465, 'CR': 0.6795463872938139, 'population_size': 21, 'generations': 196}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:08,586] Trial 34 finished with value: 0.23538995620914002 and parameters: {'F': 0.5441139600030582, 'CR': 0.2582879734712741, 'population_size': 40, 'generations': 175}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:10,411] Trial 35 finished with value: 0.23538995620914002 and parameters: {'F': 0.29587847375198945, 'CR': 0.4854124655802682, 'population_size': 18, 'generations': 185}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:11,657] Trial 36 finished with value: 0.23538995620914002 and parameters: {'F': 0.5062166649943806, 'CR': 0.4481811170593747, 'population_size': 20, 'generations': 112}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:15,330] Trial 37 finished with value: 0.23538995620914002 and parameters: {'F': 0.3221497484862452, 'CR': 0.4669972088420643, 'population_size': 49, 'generations': 125}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:17,285] Trial 38 finished with value: 0.23538995620914002 and parameters: {'F': 0.5779749010595893, 'CR': 0.6762932695063225, 'population_size': 27, 'generations': 127}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:18,252] Trial 39 finished with value: 0.23538995620914002 and parameters: {'F': 0.49347234879351354, 'CR': 0.5574991665832761, 'population_size': 22, 'generations': 78}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:21,604] Trial 40 finished with value: 0.23538995620914002 and parameters: {'F': 0.23449907704391265, 'CR': 0.38399944562017907, 'population_size': 34, 'generations': 171}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:28,156] Trial 41 finished with value: 0.23538995620914002 and parameters: {'F': 0.5957518469196238, 'CR': 0.5011378436247563, 'population_size': 65, 'generations': 157}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:31,034] Trial 42 finished with value: 0.23538995620914002 and parameters: {'F': 0.4151174223005001, 'CR': 0.5655158124938628, 'population_size': 88, 'generations': 50}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:33,947] Trial 43 finished with value: 0.23538995620914002 and parameters: {'F': 0.7075264213725693, 'CR': 0.5261241521909473, 'population_size': 18, 'generations': 292}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:36,905] Trial 44 finished with value: 0.23538995620914002 and parameters: {'F': 0.33547146818323814, 'CR': 0.3510838338655101, 'population_size': 38, 'generations': 133}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:38,092] Trial 45 finished with value: 0.23538995620914002 and parameters: {'F': 0.5516534184029472, 'CR': 0.5103214831044849, 'population_size': 14, 'generations': 152}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:38,178] Trial 46 pruned. 
+[I 2026-12-25 00:20:38,880] Trial 47 finished with value: 0.23538995620914002 and parameters: {'F': 0.49038179631213474, 'CR': 0.4282956731572888, 'population_size': 25, 'generations': 49}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:40,602] Trial 48 finished with value: 0.23538995620914002 and parameters: {'F': 0.5656343367985597, 'CR': 0.3979801197016618, 'population_size': 49, 'generations': 244}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:41,288] Trial 49 finished with value: 0.23538995620914002 and parameters: {'F': 0.3093996638181852, 'CR': 0.4123793813324168, 'population_size': 20, 'generations': 303}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:41,500] Trial 50 finished with value: 0.23538995620914002 and parameters: {'F': 0.456001029558061, 'CR': 0.555334008450938, 'population_size': 12, 'generations': 160}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:41,866] Trial 51 finished with value: 0.23538995620914002 and parameters: {'F': 0.20490332707163372, 'CR': 0.48968914380276574, 'population_size': 25, 'generations': 127}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:43,899] Trial 52 finished with value: 0.23538995620914002 and parameters: {'F': 0.30286872334782466, 'CR': 0.45541250685803736, 'population_size': 63, 'generations': 245}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:45,292] Trial 53 finished with value: 0.23538995620914002 and parameters: {'F': 0.4397124973008808, 'CR': 0.49175886947126235, 'population_size': 42, 'generations': 269}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:48,091] Trial 54 finished with value: 0.23538995620914002 and parameters: {'F': 0.4003044487609372, 'CR': 0.773418070523679, 'population_size': 77, 'generations': 263}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:48,109] Trial 55 pruned. 
+[I 2026-12-25 00:20:49,592] Trial 56 finished with value: 0.23538995620914002 and parameters: {'F': 0.28201409977661734, 'CR': 0.5582330322651552, 'population_size': 86, 'generations': 120}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:50,365] Trial 57 finished with value: 0.23538995620914002 and parameters: {'F': 0.4105941051434481, 'CR': 0.6929873174399024, 'population_size': 84, 'generations': 64}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:51,661] Trial 58 finished with value: 0.23538995620914002 and parameters: {'F': 0.5063366013146828, 'CR': 0.729758905533233, 'population_size': 37, 'generations': 290}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:53,013] Trial 59 finished with value: 0.23538995620914002 and parameters: {'F': 0.29370171619438046, 'CR': 0.4047314362905813, 'population_size': 59, 'generations': 176}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:56,794] Trial 60 finished with value: 0.23538995620914002 and parameters: {'F': 0.35011922326728406, 'CR': 0.49926156126665744, 'population_size': 60, 'generations': 483}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:57,462] Trial 61 finished with value: 0.23538995620914002 and parameters: {'F': 0.47263045318709906, 'CR': 0.6546582367471437, 'population_size': 37, 'generations': 150}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:58,079] Trial 62 finished with value: 0.23538995620914002 and parameters: {'F': 0.1932638260248044, 'CR': 0.51905172636658, 'population_size': 22, 'generations': 244}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:20:59,371] Trial 63 finished with value: 0.23538995620914002 and parameters: {'F': 0.2856622549193892, 'CR': 0.6004932936073961, 'population_size': 31, 'generations': 350}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:03,418] Trial 64 finished with value: 0.23538995620914002 and parameters: {'F': 0.27808922199725444, 'CR': 0.3681961377167706, 'population_size': 85, 'generations': 329}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:05,262] Trial 65 finished with value: 0.23538995620914002 and parameters: {'F': 0.2645709707955174, 'CR': 0.6205924078697607, 'population_size': 62, 'generations': 224}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:05,965] Trial 66 finished with value: 0.23538995620914002 and parameters: {'F': 0.159661978309857, 'CR': 0.48580598462473235, 'population_size': 19, 'generations': 322}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:13,260] Trial 67 finished with value: 0.23538995620914002 and parameters: {'F': 0.16111777517225034, 'CR': 0.366253632584023, 'population_size': 43, 'generations': 266}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:23,041] Trial 68 finished with value: 0.23538995620914002 and parameters: {'F': 0.7237301735822296, 'CR': 0.4414545656421899, 'population_size': 36, 'generations': 463}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:28,561] Trial 69 finished with value: 0.23538995620914002 and parameters: {'F': 0.3475131065748954, 'CR': 0.5173194568851457, 'population_size': 25, 'generations': 394}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:21:37,153] Trial 70 finished with value: 0.23538995620914002 and parameters: {'F': 0.3202735613520128, 'CR': 0.6492874863504409, 'population_size': 57, 'generations': 248}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:04,319] Trial 71 finished with value: 0.23538995620914002 and parameters: {'F': 0.3144640344255918, 'CR': 0.6283870285286457, 'population_size': 51, 'generations': 849}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:07,090] Trial 72 finished with value: 0.23538995620914002 and parameters: {'F': 0.4716864814094257, 'CR': 0.5876112788609508, 'population_size': 40, 'generations': 119}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:12,164] Trial 73 finished with value: 0.23538995620914002 and parameters: {'F': 0.2743248656973847, 'CR': 0.6743702361407635, 'population_size': 38, 'generations': 229}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:20,628] Trial 74 finished with value: 0.23538995620914002 and parameters: {'F': 0.4397490759643099, 'CR': 0.5752272093626669, 'population_size': 69, 'generations': 194}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:23,081] Trial 75 finished with value: 0.23538995620914002 and parameters: {'F': 0.858541221119288, 'CR': 0.5003731906609021, 'population_size': 17, 'generations': 262}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:28,804] Trial 76 finished with value: 0.23538995620914002 and parameters: {'F': 0.460524789650291, 'CR': 0.442805476052616, 'population_size': 45, 'generations': 214}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:39,711] Trial 77 finished with value: 0.23538995620914002 and parameters: {'F': 0.4890839105318515, 'CR': 0.46266057804355176, 'population_size': 30, 'generations': 631}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:22:58,513] Trial 78 finished with value: 0.23538995620914002 and parameters: {'F': 0.6085532011261451, 'CR': 0.431007278671802, 'population_size': 54, 'generations': 576}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:23:10,797] Trial 79 finished with value: 0.23538995620914002 and parameters: {'F': 0.5197935394274047, 'CR': 0.5509596681196315, 'population_size': 36, 'generations': 593}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:23:34,603] Trial 80 finished with value: 0.23538995620914002 and parameters: {'F': 0.44893272044009014, 'CR': 0.4815128884793841, 'population_size': 52, 'generations': 761}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:23:40,831] Trial 81 finished with value: 0.23538995620914002 and parameters: {'F': 0.4043128524976314, 'CR': 0.5435895789652222, 'population_size': 21, 'generations': 534}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:23:45,842] Trial 82 finished with value: 0.32514871026706327 and parameters: {'F': 0.6610685809005749, 'CR': 0.45493931392108344, 'population_size': 22, 'generations': 409}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:23:55,546] Trial 83 finished with value: 0.23538995620914002 and parameters: {'F': 0.24124609669242164, 'CR': 0.4510589911947196, 'population_size': 65, 'generations': 240}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:08,187] Trial 84 finished with value: 0.23538995620914002 and parameters: {'F': 0.3997710394023777, 'CR': 0.38914934882486296, 'population_size': 41, 'generations': 514}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:08,275] Trial 85 pruned. 
+[I 2026-12-25 00:24:19,428] Trial 86 finished with value: 0.23538995620914002 and parameters: {'F': 0.3901067829894014, 'CR': 0.43395712833817035, 'population_size': 60, 'generations': 716}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:21,221] Trial 87 finished with value: 0.23538995620914002 and parameters: {'F': 0.5882623254696141, 'CR': 0.5017325551287897, 'population_size': 49, 'generations': 286}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:22,221] Trial 88 finished with value: 0.23538995620914002 and parameters: {'F': 0.46626715498087046, 'CR': 0.26421978858554507, 'population_size': 37, 'generations': 221}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:23,495] Trial 89 finished with value: 0.23538995620914002 and parameters: {'F': 0.25876901816795417, 'CR': 0.4705788456923784, 'population_size': 44, 'generations': 232}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:27,448] Trial 90 finished with value: 0.23538995620914002 and parameters: {'F': 0.6251679473804316, 'CR': 0.4448533677259976, 'population_size': 33, 'generations': 1000}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:33,514] Trial 91 finished with value: 0.23538995620914002 and parameters: {'F': 0.4648969331798841, 'CR': 0.42758304732328867, 'population_size': 50, 'generations': 990}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:34,540] Trial 92 finished with value: 0.23538995620914002 and parameters: {'F': 0.8467596198576391, 'CR': 0.5074065754552654, 'population_size': 64, 'generations': 136}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:44,996] Trial 93 finished with value: 0.23538995620914002 and parameters: {'F': 0.37370488302278193, 'CR': 0.394895671276846, 'population_size': 60, 'generations': 676}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:24:56,187] Trial 94 finished with value: 0.23538995620914002 and parameters: {'F': 0.2632211091789673, 'CR': 0.3337521340252657, 'population_size': 52, 'generations': 355}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:25:10,833] Trial 95 finished with value: 0.23538995620914002 and parameters: {'F': 0.21372365170640928, 'CR': 0.29860358821656696, 'population_size': 30, 'generations': 865}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:25:13,512] Trial 96 finished with value: 0.23538995620914002 and parameters: {'F': 0.4408225141300791, 'CR': 0.2003400574755165, 'population_size': 23, 'generations': 209}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:25:36,069] Trial 97 finished with value: 0.23538995620914002 and parameters: {'F': 0.5042920335583102, 'CR': 0.3230437256772539, 'population_size': 71, 'generations': 501}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:25:47,164] Trial 98 finished with value: 0.23538995620914002 and parameters: {'F': 0.5196391721717802, 'CR': 0.42987346394020065, 'population_size': 27, 'generations': 724}. Best is trial 0 with value: 0.23538995620914002.
+[I 2026-12-25 00:26:01,714] Trial 99 finished with value: 0.23538995620914002 and parameters: {'F': 0.4112542825061084, 'CR': 0.31025579277472437, 'population_size': 33, 'generations': 767}. Best is trial 0 with value: 0.23538995620914002.
+Best DE parameters found by Optuna:
+  F               = 0.6244
+  CR              = 0.9556
+  population_size = 41
+  generations     = 154
+  mean error      = 0.235390
+  error evaluations per run = 6355
+
+88 of 100 trials finished; 83 reached the best value (ties).
